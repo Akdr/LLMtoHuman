@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: newsletter-long
+expected_outcome: |
+  The newsletter file is edited in place: every section is reviewed, every fact and number stays, and the response says how many sections it covered.
+context:
+  scaffold_script: place-files.sh

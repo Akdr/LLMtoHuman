@@ -1,0 +1,22 @@
+{
+  "name": "humanizer",
+  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Daniel Westerling",
+    "url": "https://github.com/Akdr"
+  },
+  "homepage": "https://github.com/Akdr/LLMtoHuman",
+  "repository": "https://github.com/Akdr/LLMtoHuman",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "prose",
+    "style"
+  ],
+  "skills": [
+    "./"
+  ]
+}
