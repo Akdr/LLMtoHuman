@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blog-post-colon-reveals
+expected_outcome: |
+  The post keeps every fact (7 engineers, 3 time zones, 25-minute standup, about 15 engineer-hours a week, 6 weeks, #blockers channel, about 2 hours, 30-minute Friday call with no agenda) and replaces the colon reveals and dramatic short sentences with sentences that name the relation, with mixed sentence lengths and more than commas and periods.

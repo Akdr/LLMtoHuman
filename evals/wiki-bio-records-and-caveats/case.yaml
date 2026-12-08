@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: wiki-bio-records-and-caveats
+expected_outcome: |
+  A plain Wikipedia-style article that keeps every fact (born 1971 in Höganäs, HDK 1992 to 1996, studio since 2001, salt-glazed stoneware, Röhsska Museum, Swedish Arts Council database, Swedish Design Prize 2014) and drops the record-citing phrasing, the corrective caveats, the trailing note, and the title-case and level-1 headings.

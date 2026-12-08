@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "llmtohuman",
+  "owner": {
+    "name": "Akdr",
+    "url": "https://github.com/Akdr"
+  },
+  "description": "Install Humanizer from LLMtoHuman as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": "./",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "editing",
+        "humanize",
+        "prose",
+        "style"
+      ]
+    }
+  ]
+}
